@@ -1,0 +1,6 @@
+{
+  "name": "SubVessel",
+  "description": "Premium subscription link manager and dashboard for v2ray, trojan, and vless configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
